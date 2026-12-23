@@ -29,9 +29,6 @@ const GREP_DESCRIPTION =
 const QUESTION_DESCRIPTION =
   "Ask the user one or more questions and wait for answers. Each question has a `header`, `question`, `options` of `{ label, description }`, and optional `multiple`; a free-form answer is always available. Returns one answer list per question. Dismissing the question cancels the call."
 
-const TODOWRITE_DESCRIPTION =
-  "Replace the current session's todo list with `todos`, an array of `{ content, status }` where `status` is one of `pending`, `in_progress`, `completed`, or `cancelled`. Every call replaces the full previous list; an empty array clears it. Returns the stored list."
-
 const SUBAGENT_BASE_DESCRIPTION =
   "Run a subagent in a separate child session with the given prompt and return its final result."
 
@@ -91,7 +88,6 @@ const TOOL_DESCRIPTIONS: Record<string, string> = {
   shell: SHELL_DESCRIPTION,
   grep: GREP_DESCRIPTION,
   question: QUESTION_DESCRIPTION,
-  todowrite: TODOWRITE_DESCRIPTION,
   subagent: SUBAGENT_BASE_DESCRIPTION,
   webfetch: WEBFETCH_DESCRIPTION,
   websearch: WEBSEARCH_DESCRIPTION,

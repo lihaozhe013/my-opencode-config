@@ -7,7 +7,6 @@ It intentionally does not store model or LLM provider configuration, credentials
 ## Included
 
 - `opencode.json`
-  - `experimental.todo`: enables the built-in `todowrite` tool so the tool set is not reduced.
   - `plugins`: loads the local minimal prompt/tool plugin and exposes `stripSystemReminders`.
 - `local-plugins/opencode-minimal/index.ts`
   - Replaces the heavy built-in system prompt for primary agents and subagents with a minimal prompt.
@@ -31,7 +30,7 @@ Do not add any of the following to this repository:
 ## Applying on a Machine
 
 1. Copy `local-plugins/opencode-minimal/` to `~/.config/opencode/local-plugins/opencode-minimal/`.
-2. Merge only the `experimental.todo` and `plugins` keys from this repository's `opencode.json` into the machine's `~/.config/opencode/opencode.json`.
+2. Merge only the `plugins` key from this repository's `opencode.json` into the machine's `~/.config/opencode/opencode.json`.
 3. Do not replace an existing local `opencode.json` wholesale, because it may contain excluded provider, MCP, permission, and shell settings.
 4. Restart or reload the OpenCode service after applying changes.
 
