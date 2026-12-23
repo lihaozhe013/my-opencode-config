@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "experimental": {
+    "todo": true
+  },
+  "plugins": [
+    {
+      "package": "./local-plugins/opencode-minimal",
+      "options": {
+        "stripSystemReminders": true
+      }
+    }
+  ]
+}
